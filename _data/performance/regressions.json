@@ -1,5 +1,5 @@
 {
-  "detectedAt" : "2026-11-27T11:39:02.812921Z",
+  "detectedAt" : "2026-11-29T14:16:01.255121Z",
   "regressions" : [ {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=1000)",
     "metricName" : "maxLatencyMs",

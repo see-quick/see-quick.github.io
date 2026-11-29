@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T11:39:39.077738+00:00",
+  "lastUpdated": "2026-11-29T14:16:31.179493+00:00",
   "runs": [
     {
       "date": "2026-09-23T00:43",
@@ -2234,44 +2234,44 @@
         "stddev": 3678.71
       },
       "controllerRollingUpdateTimeMs": {
-        "mean": 88546.5,
-        "stddev": 4427.325
+        "mean": 88496.4,
+        "stddev": 4424.82
       },
       "totalRollingUpdateTimeMs": {
         "mean": 165057.5,
         "stddev": 8252.875
       },
       "jvmMemoryUsedMaxMb": {
-        "mean": 174.55536,
-        "stddev": 8.727768000000001
+        "mean": 174.70049,
+        "stddev": 8.7350245
       },
       "jvmMemoryUsedAvgMb": {
-        "mean": 166.78768,
-        "stddev": 8.339384
+        "mean": 166.94087,
+        "stddev": 8.3470435
       },
       "processCpuUsageMax": {
-        "mean": 0.52298,
-        "stddev": 0.11148906493463832
+        "mean": 0.52538,
+        "stddev": 0.11115533095627937
       },
       "processCpuUsageAvg": {
-        "mean": 0.10764,
-        "stddev": 0.01432307229612418
+        "mean": 0.10988,
+        "stddev": 0.013624155019670027
       },
       "jvmThreadsLiveMax": {
-        "mean": 50.8,
-        "stddev": 2.54
+        "mean": 50.7,
+        "stddev": 2.535
       },
       "jvmGcPauseMaxSeconds": {
-        "mean": 0.1972,
-        "stddev": 0.12666791227457724
+        "mean": 0.207,
+        "stddev": 0.12439614141925785
       },
       "reconciliationDurationMaxSeconds": {
-        "mean": 95.06948,
-        "stddev": 4.753474
+        "mean": 95.20304,
+        "stddev": 4.760152000000001
       },
       "reconciliationDurationAvgSeconds": {
-        "mean": 11.80714,
-        "stddev": 1.4683263194535472
+        "mean": 11.76142,
+        "stddev": 1.4908889427452334
       }
     },
     "user-operator-latencyUseCase-numberOfKafkaUsers-1000": {
@@ -2288,8 +2288,8 @@
         "stddev": 1.2230928010580389
       },
       "p50LatencyMs": {
-        "mean": 11.3,
-        "stddev": 1.345362404707371
+        "mean": 11.4,
+        "stddev": 1.42828568570857
       },
       "p95LatencyMs": {
         "mean": 22.0,
@@ -2300,28 +2300,28 @@
         "stddev": 2.0024984394500787
       },
       "jvmMemoryUsedMaxMb": {
-        "mean": 279.63538,
-        "stddev": 13.981769
+        "mean": 282.86111,
+        "stddev": 14.143055500000001
       },
       "jvmMemoryUsedAvgMb": {
-        "mean": 192.91911,
-        "stddev": 9.6459555
+        "mean": 192.9281,
+        "stddev": 9.646405000000001
       },
       "processCpuUsageMax": {
-        "mean": 0.47635000000000005,
-        "stddev": 0.09722680957431441
+        "mean": 0.50681,
+        "stddev": 0.11183185100855657
       },
       "processCpuUsageAvg": {
-        "mean": 0.09122,
-        "stddev": 0.008457872072808858
+        "mean": 0.09202,
+        "stddev": 0.008652375396386821
       },
       "jvmThreadsLiveMax": {
-        "mean": 119.4,
-        "stddev": 5.970000000000001
+        "mean": 119.3,
+        "stddev": 5.965
       },
       "jvmGcPauseMaxSeconds": {
-        "mean": 0.2071,
-        "stddev": 0.06489907549418557
+        "mean": 0.2238,
+        "stddev": 0.06668852974837576
       }
     },
     "user-operator-scalabilityUseCase-numberOfKafkaUsers-100": {
@@ -2332,14 +2332,14 @@
     },
     "topic-operator-scalabilityUseCase-numberOfTopics-2": {
       "reconciliationIntervalMs": {
-        "mean": 10621.8,
-        "stddev": 531.09
+        "mean": 10657.3,
+        "stddev": 532.865
       }
     },
     "topic-operator-scalabilityUseCase-numberOfTopics-125": {
       "reconciliationIntervalMs": {
-        "mean": 20780.8,
-        "stddev": 1039.04
+        "mean": 20793.5,
+        "stddev": 1039.675
       }
     },
     "topic-operator-scalabilityUseCase-numberOfTopics-250": {
@@ -2350,26 +2350,26 @@
     },
     "user-operator-scalabilityUseCase-numberOfKafkaUsers-10": {
       "reconciliationIntervalMs": {
-        "mean": 10433.1,
-        "stddev": 521.6550000000001
+        "mean": 10447.3,
+        "stddev": 522.365
       }
     },
     "user-operator-latencyUseCase-numberOfKafkaUsers-2000": {
       "minLatencyMs": {
-        "mean": 6.6,
-        "stddev": 0.4898979485566356
+        "mean": 6.5,
+        "stddev": 0.5
       },
       "maxLatencyMs": {
         "mean": 19.0,
         "stddev": 0.9500000000000001
       },
       "averageLatencyMs": {
-        "mean": 10.416,
-        "stddev": 0.5208
+        "mean": 10.474,
+        "stddev": 0.5237
       },
       "p50LatencyMs": {
-        "mean": 8.9,
-        "stddev": 0.8306623862918076
+        "mean": 9.0,
+        "stddev": 0.8944271909999159
       },
       "p95LatencyMs": {
         "mean": 15.2,
@@ -2380,34 +2380,34 @@
         "stddev": 0.81
       },
       "jvmMemoryUsedMaxMb": {
-        "mean": 278.08391,
-        "stddev": 13.9041955
+        "mean": 278.35676,
+        "stddev": 13.917838000000001
       },
       "jvmMemoryUsedAvgMb": {
-        "mean": 217.04863,
-        "stddev": 10.852431500000002
+        "mean": 217.36307000000002,
+        "stddev": 10.868153500000002
       },
       "processCpuUsageMax": {
-        "mean": 0.39773000000000003,
-        "stddev": 0.04891177874500171
+        "mean": 0.38994,
+        "stddev": 0.04985587628354356
       },
       "processCpuUsageAvg": {
-        "mean": 0.056299999999999996,
-        "stddev": 0.008569597423449949
+        "mean": 0.05543,
+        "stddev": 0.00851
       },
       "jvmThreadsLiveMax": {
-        "mean": 123.4,
-        "stddev": 7.296574538781879
+        "mean": 121.5,
+        "stddev": 6.075
       },
       "jvmGcPauseMaxSeconds": {
-        "mean": 0.3595,
-        "stddev": 0.07508428597249893
+        "mean": 0.356,
+        "stddev": 0.07354182483457967
       }
     },
     "topic-operator-scalabilityUseCase-numberOfTopics-25": {
       "reconciliationIntervalMs": {
-        "mean": 10763.8,
-        "stddev": 538.1899999999999
+        "mean": 10758.5,
+        "stddev": 537.9250000000001
       }
     },
     "user-operator-scalabilityUseCase-numberOfKafkaUsers-500": {
@@ -2436,8 +2436,8 @@
         "stddev": 0.8832689284696928
       },
       "p50LatencyMs": {
-        "mean": 9.6,
-        "stddev": 0.8
+        "mean": 9.8,
+        "stddev": 0.8717797887081347
       },
       "p95LatencyMs": {
         "mean": 18.1,
@@ -2448,28 +2448,28 @@
         "stddev": 2.5298221281347035
       },
       "jvmMemoryUsedMaxMb": {
-        "mean": 285.93224,
-        "stddev": 14.296612
+        "mean": 286.66683,
+        "stddev": 14.333341500000001
       },
       "jvmMemoryUsedAvgMb": {
-        "mean": 221.97197,
-        "stddev": 11.098598500000001
+        "mean": 222.29343,
+        "stddev": 11.1146715
       },
       "processCpuUsageMax": {
-        "mean": 0.42861000000000005,
-        "stddev": 0.11751567937939177
+        "mean": 0.41353999999999996,
+        "stddev": 0.11221868115425346
       },
       "processCpuUsageAvg": {
-        "mean": 0.058589999999999996,
-        "stddev": 0.008903869945141831
+        "mean": 0.05836,
+        "stddev": 0.008917421151880179
       },
       "jvmThreadsLiveMax": {
-        "mean": 121.6,
-        "stddev": 6.08
+        "mean": 119.7,
+        "stddev": 5.985
       },
       "jvmGcPauseMaxSeconds": {
-        "mean": 0.25880000000000003,
-        "stddev": 0.07779434426743373
+        "mean": 0.2525,
+        "stddev": 0.07085654521637362
       }
     }
   }
