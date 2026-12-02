@@ -1,120 +1,120 @@
 {
-  "detectedAt" : "2026-12-01T10:54:23.899807Z",
+  "detectedAt" : "2026-12-02T02:58:39.655481Z",
   "regressions" : [ {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=1000)",
     "metricName" : "maxLatencyMs",
-    "currentValue" : 41.0,
+    "currentValue" : 43.0,
     "baselineMean" : 28.7,
     "baselineStddev" : 3.034798181098704,
-    "deviations" : 4.05298779886146,
+    "deviations" : 4.712010205180397,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=1000)",
     "metricName" : "p99LatencyMs",
-    "currentValue" : 35.0,
+    "currentValue" : 32.0,
     "baselineMean" : 24.3,
     "baselineStddev" : 2.0024984394500787,
-    "deviations" : 5.343325012996468,
+    "deviations" : 3.8451965046797016,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorScalabilityPerformance (numberOfKafkaUsers=100)",
     "metricName" : "reconciliationIntervalMs",
-    "currentValue" : 61832.0,
+    "currentValue" : 82702.0,
     "baselineMean" : 17191.0,
     "baselineStddev" : 8597.259668057026,
-    "deviations" : 5.192468498522022,
+    "deviations" : 7.619986196695328,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "TopicOperatorScalabilityPerformance (numberOfTopics=250)",
     "metricName" : "reconciliationIntervalMs",
-    "currentValue" : 30980.0,
+    "currentValue" : 30929.0,
     "baselineMean" : 25665.0,
     "baselineStddev" : 1283.25,
-    "deviations" : 4.141827391389051,
+    "deviations" : 4.102084550944866,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "ClusterOperatorRollingUpdatePerformance",
     "metricName" : "brokerRollingUpdateTimeMs",
-    "currentValue" : 93352.0,
+    "currentValue" : 93176.0,
     "baselineMean" : 73574.2,
     "baselineStddev" : 3678.71,
-    "deviations" : 5.376286796186707,
+    "deviations" : 5.3284439382283475,
+    "threshold" : 2.0,
+    "passed" : false
+  }, {
+    "testName" : "UserOperatorScalabilityPerformance (numberOfKafkaUsers=10)",
+    "metricName" : "reconciliationIntervalMs",
+    "currentValue" : 20600.0,
+    "baselineMean" : 10457.5,
+    "baselineStddev" : 522.875,
+    "deviations" : 19.397561558689937,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=2000)",
     "metricName" : "maxLatencyMs",
-    "currentValue" : 60.0,
+    "currentValue" : 36.0,
     "baselineMean" : 19.0,
     "baselineStddev" : 0.9500000000000001,
-    "deviations" : 43.1578947368421,
+    "deviations" : 17.89473684210526,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=2000)",
     "metricName" : "averageLatencyMs",
-    "currentValue" : 11.59,
+    "currentValue" : 12.78,
     "baselineMean" : 10.474,
     "baselineStddev" : 0.5237,
-    "deviations" : 2.1309910253962183,
+    "deviations" : 4.403284323085734,
+    "threshold" : 2.0,
+    "passed" : false
+  }, {
+    "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=2000)",
+    "metricName" : "p50LatencyMs",
+    "currentValue" : 11.0,
+    "baselineMean" : 9.0,
+    "baselineStddev" : 0.8944271909999159,
+    "deviations" : 2.23606797749979,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=2000)",
     "metricName" : "p95LatencyMs",
-    "currentValue" : 19.0,
+    "currentValue" : 24.0,
     "baselineMean" : 15.2,
     "baselineStddev" : 0.76,
-    "deviations" : 5.000000000000001,
+    "deviations" : 11.578947368421053,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=2000)",
     "metricName" : "p99LatencyMs",
-    "currentValue" : 27.0,
+    "currentValue" : 29.0,
     "baselineMean" : 16.2,
     "baselineStddev" : 0.81,
-    "deviations" : 13.333333333333334,
+    "deviations" : 15.802469135802468,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorScalabilityPerformance (numberOfKafkaUsers=500)",
     "metricName" : "reconciliationIntervalMs",
-    "currentValue" : 304255.0,
+    "currentValue" : 407782.0,
     "baselineMean" : 27955.3,
     "baselineStddev" : 28201.373746858502,
-    "deviations" : 9.797384428153203,
+    "deviations" : 13.468375810675212,
     "threshold" : 2.0,
     "passed" : false
   }, {
     "testName" : "UserOperatorScalabilityPerformance (numberOfKafkaUsers=200)",
     "metricName" : "reconciliationIntervalMs",
-    "currentValue" : 142348.0,
+    "currentValue" : 153792.0,
     "baselineMean" : 22206.6,
     "baselineStddev" : 14538.18733680372,
-    "deviations" : 8.263850039671699,
-    "threshold" : 2.0,
-    "passed" : false
-  }, {
-    "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=1500)",
-    "metricName" : "maxLatencyMs",
-    "currentValue" : 37.0,
-    "baselineMean" : 24.9,
-    "baselineStddev" : 1.972308292331602,
-    "deviations" : 6.134943531417066,
-    "threshold" : 2.0,
-    "passed" : false
-  }, {
-    "testName" : "UserOperatorLatencyPerformance (numberOfKafkaUsers=1500)",
-    "metricName" : "p99LatencyMs",
-    "currentValue" : 29.0,
-    "baselineMean" : 23.0,
-    "baselineStddev" : 2.5298221281347035,
-    "deviations" : 2.3717082451262845,
+    "deviations" : 9.051018325158656,
     "threshold" : 2.0,
     "passed" : false
   } ]
